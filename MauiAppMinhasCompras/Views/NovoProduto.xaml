@@ -1,0 +1,9 @@
+<ContentPage x:Class="MauiAppMinhasCompras.Views.NovoProduto"
+             Title="NovoProduto">
+    <VerticalStackLayout>
+        <Label 
+            Text="Welcome to .NET MAUI!"
+            VerticalOptions="Center" 
+            HorizontalOptions="Center" />
+    </VerticalStackLayout>
+</ContentPage>
